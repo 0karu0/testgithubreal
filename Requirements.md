@@ -1,7 +1,5 @@
 **nopCommerce Web QA 프로젝트 요구사항 명세서**
 
-TEST 문구
-
 _Software Requirements Specification (SRS)_
 
 | **문서 버전**     | 1.0                              |
